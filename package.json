@@ -13,9 +13,12 @@
   "keywords": [],
   "author": "isour",
   "license": "ISC",
-  "type": "commonjs",
+  "type": "module",
   "bugs": {
     "url": "https://github.com/isour/test-program-please-ignore-nodejs-project-460/issues"
   },
-  "homepage": "https://github.com/isour/test-program-please-ignore-nodejs-project-460#readme"
+  "homepage": "https://github.com/isour/test-program-please-ignore-nodejs-project-460#readme",
+  "bin": {
+    "calc-trainer": "bin/calc-trainer.js"
+  }
 }

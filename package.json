@@ -20,7 +20,8 @@
   "homepage": "https://github.com/isour/test-program-please-ignore-nodejs-project-460#readme",
   "bin": {
     "calc-trainer": "bin/calc-trainer.js",
-    "calc-multiply": "bin/calc-multiply.js"
+    "calc-multiply": "bin/calc-multiply.js",
+    "calc-perimeter": "bin/calc-perimeter.js"
   },
   "dependencies": {
     "readline-sync": "^1.4.10"

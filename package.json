@@ -23,7 +23,8 @@
     "calc-multiply": "bin/calc-multiply.js",
     "calc-perimeter": "bin/calc-perimeter.js",
     "calc-minutes": "bin/calc-minutes.js",
-    "calc-half": "bin/calc-half.js"
+    "calc-half": "bin/calc-half.js",
+    "calc-more": "bin/calc-more.js"
   },
   "dependencies": {
     "readline-sync": "^1.4.10"

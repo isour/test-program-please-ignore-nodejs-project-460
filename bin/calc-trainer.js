@@ -1,3 +1,5 @@
 #!/usr/bin/env node
 
-console.log("Welcome to the Calculation Trainer!");
+import { greet } from '../src/cli.js';
+
+greet();

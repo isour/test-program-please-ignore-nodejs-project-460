@@ -21,7 +21,8 @@
   "bin": {
     "calc-trainer": "bin/calc-trainer.js",
     "calc-multiply": "bin/calc-multiply.js",
-    "calc-perimeter": "bin/calc-perimeter.js"
+    "calc-perimeter": "bin/calc-perimeter.js",
+    "calc-minutes": "bin/calc-minutes.js"
   },
   "dependencies": {
     "readline-sync": "^1.4.10"

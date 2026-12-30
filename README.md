@@ -22,7 +22,15 @@ cd test-program-please-ignore-nodejs-project-460
 
 ## Использование
 
-<!-- Добавьте примеры запуска и запись asciinema — именно это смотрит работодатель -->
+### Демонстрации игр
+
+Каждая запись показывает победу и завершение игры после неправильного ответа.
+
+- [Произведение — calc-multiply](https://asciinema.org/a/z3txVKvStKTgIEpr)
+- [Периметр прямоугольника — calc-perimeter](https://asciinema.org/a/vA4uDedDjUoiMDiH)
+- [Перевод времени в минуты — calc-minutes](https://asciinema.org/a/N35dfewfqnioXKxL)
+- [Половина числа — calc-half](https://asciinema.org/a/BItb9KYR0FMFEDQn)
+- [Сравнение чисел — calc-more](https://asciinema.org/a/8FWEh3YR6tDfFbIY)
 
 ---
 

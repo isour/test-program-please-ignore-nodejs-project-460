@@ -1,5 +1,5 @@
 {
-  "name": "@isour/test-program-please-ignore-nodejs-project-460",
+  "name": "@hexlet/code",
   "version": "1.0.0",
   "description": "Тренажёр вычислений — набор консольных игр на устный счёт",
   "main": "index.js",
